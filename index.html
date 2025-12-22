@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Новым годом!</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Контейнер для снега — в самом начале -->
+    <div class="snow-container" id="snowContainer"></div>
+
+    <div class="container">
+        <h1>С Новым 2026 годом!</h1>
+
+        <div class="greeting">
+            Пусть Новый год принесет море радости и тепла близких, ясную цель на каждый день, уверенность и силу в решениях, вдохновение на новые свершения и вдохновение видеть мир с добротой. Пусть здоровье крепнет с каждым утром, гармония наполняет дом, улыбки и маленькие победы сопровождают повсюду, а тревоги уходят прочь. Пусть рядом будут поддержка и близкие, светлый настрой и ясность мыслей, чтобы каждый момент был наполнен теплом, уютом и любовью. Пусть новые встречи дарят приятные сюрпризы, а энергия и энтузиазм не покидают на протяжении всего года. Желаю простого и многообещающего года, в котором каждый день приносит радость, благодарность и мир в сердце.
+        </div>
+
+        <button id="startQuiz">Пройти новогоднюю викторину</button>
+
+        <div class="quiz-container" id="quiz">
+            <div class="question" id="q1">
+                1. Как звали девочку из мультфильма «Снегурочка» (1952)?
+            </div>
+            <div class="options">
+                <button class="option" data-q="1" data-ans="a">А) Купава</button>
+                <button class="option" data-q="1" data-ans="b">Б) Снегурочка</button>
+                <button class="option" data-q="1" data-ans="c">В) Леля</button>
+            </div>
+
+            <div class="question" id="q2">
+                2. В каком фильме звучала фраза: «Есть установка весело встретить Новый год»?
+            </div>
+            <div class="options">
+                <button class="option" data-q="2" data-ans="a">А) «Карнавальная ночь»</button>
+                <button class="option" data-q="2" data-ans="b">Б) «Ирония судьбы»</button>
+                <button class="option" data-q="2" data-ans="c">В) «Чародеи»</button>
+            </div>
+
+            <div class="question" id="q3">
+                3. Какой зверь был главным героем мультфильма «Ну, погоди!»?
+            </div>
+            <div class="options">
+                <button class="option" data-q="3" data-ans="a">А) Волк</button>
+                <button class="option" data-q="3" data-ans="b">Б) Заяц</button>
+                <button class="option" data-q="3" data-ans="c">В) Медведь</button>
+            </div>
+
+            <div class="question" id="q4">
+                4. Загадка: Без рук, без ног, а рисовать умеет. Что это?
+            </div>
+            <div class="options">
+                <button class="option" data-q="4" data-ans="a">А) Ветер</button>
+                <button class="option" data-q="4" data-ans="b">Б) Мороз</button>
+                <button class="option" data-q="4" data-ans="c">В) Дождь</button>
+            </div>
+
+            <div class="question" id="q5">
+                5. В каком городе происходит действие фильма «Ирония судьбы, или С лёгким паром!»?
+            </div>
+            <div class="options">
+                <button class="option" data-q="5" data-ans="a">А) Москва</button>
+                <button class="option" data-q="5" data-ans="b">Б) Ленинград</button>
+                <button class="option" data-q="5" data-ans="c">В) Киев</button>
+            </div>
+
+            <button id="checkAnswers">Проверить ответы</button>
+            <div class="result" id="result"></div>
+            <button class="restart-btn" id="restartBtn">Начать заново</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
